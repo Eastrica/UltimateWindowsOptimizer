@@ -348,27 +348,37 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
 
 <details>
 <summary><b>У меня появились статтеры в первые 5 минут после оптимизации — это нормально?</b></summary>
+  
 Да. При первом запуске (или после обновления видеодрайвера) скрипт очищает старый кэш шейдеров DirectX/NVIDIA/AMD. В первые 5–10 минут игры драйвер заново компилирует чистый кэш под актуальную систему — затем фреймтайм стабилизируется. При повторных прогонах без смены версии видеодрайвера кэш шейдеров сохраняется автоматически.
+  
 </details>
 
 <details>
 <summary><b>Безопасен ли скрипт для Riot Vanguard (Valorant), FACEIT AC, EAC и BattlEye?</b></summary>
+  
 Да. Скрипт автоматически обнаруживает службы/драйверы этих античитов, принудительно блокирует режим совместимости в GUI, отменяет отключение VBS/HVCI/ELAM/PCA/Spectre/DSE, отключает `DSOAL` и `HIDUSBF`, сохраняет журналы событий античитов, а `Thread Director` предлагает безопасный режим без модификации процесса игры.
+  
 </details>
 
 <details>
 <summary><b>Нужно ли запускать ISLC или Process Lasso ProBalance вместе с Eastrica?</b></summary>
+  
 Нет. На стационарных ПК `GlobalTimerResolutionRequests = 1` + нативный `EastricaTimerHolder.exe` удерживают системный таймер `~0.5 мс` с нулевой нагрузкой, а `ProBalance` в Process Lasso отключается автоматически (`OocOn=false`), чтобы не конфликтовать с `Eastrica Thread Director`.
+  
 </details>
 
 <details>
 <summary><b>Почему на моём Dual-CCD AMD Ryzen X3D не удалился Xbox Game Bar и осталась парковка ядер?</b></summary>
+  
 На процессорах `7900X3D`, `7950X3D`, `9900X3D` и `9950X3D` драйвер `amd3dvcacheSvc` использует связку с Xbox Game Bar и механизм Core Parking для усыпления второго чиплета (CCD1) в C6. Скрипт автоматически защищает эти компоненты на Dual-CCD X3D, чтобы игры не вытекали на не-3D-кэш ядра.
+  
 </details>
 
 <details>
 <summary><b>Что делать, если после крупного обновления Windows (26H2 / 27H2) часть настроек сбросилась?</b></summary>
+  
 Задача `Eastrica_PostUpdate_Audit` автоматически проверяет смену номера сборки Windows Update и предупреждает о дрейфе политик, а `Eastrica_Persistence_BloatBlocker` восстанавливает ключевые HKLM-политики (Recall, Copilot, Edge, Windows Backup, Spotlight, Search) при каждом входе. Также можно в любой момент выполнить проверку командой `.\EastricaUltimateWindowsOptimizer.ps1 -AuditOnly`.
+
 </details>
 
 ---
