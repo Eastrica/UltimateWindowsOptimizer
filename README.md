@@ -397,6 +397,10 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 
 ## 🇷🇺 Русская версия
 
+<p align="center">
+  <img width="1024" height="575" alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/2b9db32e-f45b-42d2-b3bc-b10d18ba3724" />
+</p>
+
 <div align="center">
 
 **Комплексная интеллектуальная платформа для оптимизации Windows 10/11, минимизации системных задержек (DPC/ISR и Input Lag), настройки аппаратной топологии и развёртывания среды ИИ/разработки — со встроенным Thread Director и полным/выборочным откатом.**
