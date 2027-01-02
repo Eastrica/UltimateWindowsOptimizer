@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/145e9f54-3adf-4830-8c39-1f763e7352b6" />
+  <img alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/3d68000c-be06-4679-a802-497442a727a7" />
 </p>
 
 <h1 align="center">⚡ Eastrica Ultimate Windows Optimizer</h1>
