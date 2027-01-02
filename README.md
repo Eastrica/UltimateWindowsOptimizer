@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1024" height="575" alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/269ffae9-4010-495b-bc6a-56ec88bfaef5" />
+  <img alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/145e9f54-3adf-4830-8c39-1f763e7352b6" />
 </p>
 
 <h1 align="center">⚡ Eastrica Ultimate Windows Optimizer</h1>
@@ -18,7 +18,7 @@
 </div>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/965ee491-f0b2-48bb-a68f-f93e26cf02cb" width="100%" alt="" />
+  <img alt="divider" src="https://github.com/user-attachments/assets/78bbbfb1-2352-4fb7-b479-f366088590d1" height="65" alt="" />
 </p>
 
 <a id="en"></a>
@@ -41,7 +41,7 @@
 </div>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/965ee491-f0b2-48bb-a68f-f93e26cf02cb" width="100%" alt="" />
+  <img alt="divider" src="https://github.com/user-attachments/assets/78bbbfb1-2352-4fb7-b479-f366088590d1" height="65" alt="" />
 </p>
 
 ### 🎯 Key Features and Benefits
@@ -56,9 +56,8 @@ Stock Windows 10 and Windows 11 (including **24H2 / 25H2 / 26H2**) are tuned for
 **Eastrica Ultimate Windows Optimizer** brings the OS to a clean, tuned state in a single 81-step pass, dynamically adapting every setting to your hardware topology, monitors, anti-cheats, storage bus, and workflow — **with full pre-run backups and measurable BEFORE → AFTER telemetry**.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 🆚 How It Differs from Other Scripts and Tweakers
 
 Most tweakers (`.bat` / `.reg` packs and simple debloaters) blindly apply static registry edits to every machine. **Eastrica** is engineered as a hardware-aware, reversible platform:
@@ -75,9 +74,8 @@ Most tweakers (`.bat` / `.reg` packs and simple debloaters) blindly apply static
 | **Win 11 25H2/26H2 Ready** | Outdated Win 7/10 registry myths | Uses `DisableOverlays=1` for MPO on 25H2+, optional native **`nvmedisk.sys`** driver (with BitLocker & SafeBoot safety), blocks `Recall`, `Click to Do`, `Copilot Cowork`, `PITR`, `EnableWindowsBackup=0`, and shifts `WSAIFabricSvc` safely to `Manual` |
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 📋 System Requirements
 
 - **OS:** Windows 10 (Build `10240+`) or Windows 11 (including `24H2`, `25H2`, `26H2`, Build `26200+`).
@@ -91,9 +89,8 @@ Most tweakers (`.bat` / `.reg` packs and simple debloaters) blindly apply static
 > 3. If Windows has a **Pending Reboot** after updates, the script detects it at launch and warns before modifying BCD/registry.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 🚀 Quick Start
 
 1. Download `EastricaUltimateWindowsOptimizer.ps1` to a folder of your choice.
@@ -115,9 +112,8 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Path\To\Eastric
 5. **Reboot your PC** once completed so kernel, HAGS/MPO, MSI Mode, and BCD changes take full effect.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 🖥 GUI, Presets and Software Picklist
 
 The script renders a custom GDI+ Dark Fluent WinForms UI with **High-DPI scaling**, Windows 11 dark title bar & rounded corners, dark tooltips, a built-in **`?`** guide, and live status badges on each option card (**`Active`** / **`Default`**).
@@ -188,9 +184,8 @@ Clicking **Create Autounattend.xml** generates a Windows 10/11 unattended setup 
 - Compresses the script with all selected checkboxes using **GZip + Base64** inside `<Extensions>` (staying under Windows Setup's 259-char path limit), extracts it in `specialize` (with `BypassNRO=1`), and executes it with `-Unattended` in `oobeSystem` (`FirstLogonCommands`).
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### ⚙️ Detailed Optimization Architecture
 
 <details>
@@ -269,9 +264,8 @@ Clicking **Create Autounattend.xml** generates a Windows 10/11 unattended setup 
 </details>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 🧰 Built-in Utilities and Eastrica Thread Director
 
 The script installs a complete utility suite into `C:\EastricaTools\Scripts` and integrates it into Windows context menus:
@@ -304,9 +298,8 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
   - `Block / Allow Network (Firewall)` *(on `.exe` — 1-click inbound/outbound firewall toggle)*
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 💻 Command-Line Parameters (CLI)
 
 | Parameter | Type | Description |
@@ -343,9 +336,8 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
 ```
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 📊 Diagnostics, Reporting and Artifacts
 
 - **BEFORE → AFTER Comparison:** Kernel DPC load (`%`), DPC queue/sec, free RAM (`MB`), active services count, and kernel timer resolution (`ms`).
@@ -358,9 +350,8 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
   - `%USERPROFILE%\Desktop\Eastrica_Manual_Guide.txt` — detailed user handbook (auto-generated in EN or RU) covering BIOS, RAM timings, displays, gaming laptops, AI, and troubleshooting.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### 🔄 Full and Selective Rollback
 
 1. **1-Click GUI Uninstall:** Re-run the script and click the **`🗑`** trash icon in the top-right corner. It triggers `Eastrica_Complete_Rollback.cmd`, stops tasks/timer holder, removes context menus, `Eastrica` registry keys, and Ninja `PATH`, and cleanly deletes `C:\EastricaTools`.
@@ -369,9 +360,8 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
 4. **Windows System Restore:** `Win + R` → `rstrui.exe` → select `Eastrica_Full_Backup_<Date>`.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
-
 ### ❓ Frequently Asked Questions (FAQ)
 
 <details>
@@ -416,7 +406,7 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 </div>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/965ee491-f0b2-48bb-a68f-f93e26cf02cb" width="100%" alt="" />
+  <img alt="divider" src="https://github.com/user-attachments/assets/78bbbfb1-2352-4fb7-b479-f366088590d1" height="65" alt="" />
 </p>
 
 <a id="ru"></a>
@@ -424,9 +414,8 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 ## 🇷🇺 Русская версия
 
 <p align="center">
-  <img width="1024" height="575" alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/88f6f03e-e76d-4b1a-9bfa-ba0df681bb2b" />
+  <img alt="Eastrica Ultimate Windows Optimizer" src="https://github.com/user-attachments/assets/537bcec5-2778-43d0-a4ec-fcf498da2a93" />
 </p>
-
 <div align="center">
 
 **Комплексная интеллектуальная платформа для оптимизации Windows 10/11, минимизации системных задержек (DPC/ISR и Input Lag), настройки аппаратной топологии и развёртывания среды ИИ/разработки — со встроенным Thread Director и полным/выборочным откатом.**
@@ -443,9 +432,8 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 </div>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/965ee491-f0b2-48bb-a68f-f93e26cf02cb" width="100%" alt="" />
+  <img alt="divider" src="https://github.com/user-attachments/assets/78bbbfb1-2352-4fb7-b479-f366088590d1" height="65" alt="" />
 </p>
-
 ### 🎯 Ключевые возможности и польза
 
 Стандартная конфигурация Windows 10 и особенно Windows 11 (включая ветки **24H2 / 25H2 / 26H2**) оптимизирована под универсальную совместимость и фоновые облачные сервисы Microsoft, а не под стабильный фреймтайм (`0.1% / 1% Low FPS`), низкий инпут-лаг или локальные нейросети. Из-за этого даже мощные системы сталкиваются с:
@@ -458,7 +446,7 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 **Eastrica Ultimate Windows Optimizer** за один прогон (81 шаг) приводит систему в эталонное состояние, адаптируя каждый параметр под конкретное железо, мониторы, античиты, тип накопителей и задачи пользователя — **с полным резервным копированием «до» и объективным замером результата «после»**.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 🆚 Чем отличается от других скриптов и твикеров
@@ -477,7 +465,7 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 | **Актуальность под Win 11 25H2/26H2** | Устаревшие ключи Win7/10 | Поддержка `DisableOverlays=1` для MPO на 25H2+, опциональный нативный стек **`nvmedisk.sys`** (с защитой BitLocker и SafeBoot), блокировка `Recall`, `Click to Do`, `Copilot Cowork`, `PITR`, `EnableWindowsBackup=0` и защита `WSAIFabricSvc` (`Manual`) |
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 📋 Системные требования
@@ -493,7 +481,7 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 > 3. Если Windows ожидает перезагрузки после установки обновлений (`Pending Reboot`), скрипт автоматически обнаружит это и предупредит перед правкой BCD/реестра.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 🚀 Быстрый старт
@@ -517,7 +505,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
 5. После завершения работы **перезагрузите ПК**, чтобы вступили в силу изменения ядра, HAGS/MPO, MSI Mode и загрузчика BCD.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 🖥 Графический интерфейс, пресеты и ПО
@@ -590,7 +578,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
 - Сжимает скрипт вместе со всеми выбранными вами галочками в **GZip + Base64** внутри узла `<Extensions>` (не нарушая ограничение Windows Setup в 259 символов на строку команды), распаковывает на этапе `specialize` (с `BypassNRO=1`) и запускает с `-Unattended` на этапе `oobeSystem` (`FirstLogonCommands`).
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### ⚙️ Подробная архитектура оптимизаций
@@ -671,7 +659,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
 </details>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 🧰 Набор утилит и Eastrica Thread Director
@@ -709,7 +697,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
   - `Блокировать / Разрешить сеть (Брандмауэр)` *(на `.exe` — тумблер блокировки входящего и исходящего трафика в 1 клик)*
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 💻 Параметры командной строки (CLI)
@@ -748,7 +736,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
 ```
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 📊 Диагностика, отчётность и артефакты
@@ -765,7 +753,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
   - `%USERPROFILE%\Desktop\Eastrica_Manual_Guide.txt` — подробное руководство пользователя (на русском или английском языке в зависимости от локали системы), включая инструкции по BIOS, ОЗУ, дисплеям, ноутбукам, ИИ и устранению неполадок.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### 🔄 Полный и выборочный откат
@@ -782,7 +770,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
    `Win + R` → `rstrui.exe` → выберите точку `Eastrica_Full_Backup_<Дата>`.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f29071e-31f1-4174-ac25-ac2e6a9417b3" width="100%" alt="" />
+  <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
 
 ### ❓ Частые вопросы (FAQ)
@@ -829,7 +817,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Путь\к\Eas
 </div>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/965ee491-f0b2-48bb-a68f-f93e26cf02cb" width="100%" alt="" />
+  <img alt="divider" src="https://github.com/user-attachments/assets/78bbbfb1-2352-4fb7-b479-f366088590d1" height="65" alt="" />
 </p>
 
 <div align="center">
