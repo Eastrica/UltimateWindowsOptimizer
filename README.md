@@ -58,6 +58,7 @@ Stock Windows 10 and Windows 11 (including **24H2 / 25H2 / 26H2**) are tuned for
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 🆚 How It Differs from Other Scripts and Tweakers
 
 Most tweakers (`.bat` / `.reg` packs and simple debloaters) blindly apply static registry edits to every machine. **Eastrica** is engineered as a hardware-aware, reversible platform:
@@ -76,6 +77,7 @@ Most tweakers (`.bat` / `.reg` packs and simple debloaters) blindly apply static
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 📋 System Requirements
 
 - **OS:** Windows 10 (Build `10240+`) or Windows 11 (including `24H2`, `25H2`, `26H2`, Build `26200+`).
@@ -91,6 +93,7 @@ Most tweakers (`.bat` / `.reg` packs and simple debloaters) blindly apply static
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 🚀 Quick Start
 
 1. Download `EastricaUltimateWindowsOptimizer.ps1` to a folder of your choice.
@@ -114,6 +117,7 @@ powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File "C:\Path\To\Eastric
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 🖥 GUI, Presets and Software Picklist
 
 The script renders a custom GDI+ Dark Fluent WinForms UI with **High-DPI scaling**, Windows 11 dark title bar & rounded corners, dark tooltips, a built-in **`?`** guide, and live status badges on each option card (**`Active`** / **`Default`**).
@@ -186,6 +190,7 @@ Clicking **Create Autounattend.xml** generates a Windows 10/11 unattended setup 
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### ⚙️ Detailed Optimization Architecture
 
 <details>
@@ -266,6 +271,7 @@ Clicking **Create Autounattend.xml** generates a Windows 10/11 unattended setup 
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 🧰 Built-in Utilities and Eastrica Thread Director
 
 The script installs a complete utility suite into `C:\EastricaTools\Scripts` and integrates it into Windows context menus:
@@ -300,6 +306,7 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 💻 Command-Line Parameters (CLI)
 
 | Parameter | Type | Description |
@@ -338,6 +345,7 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 📊 Diagnostics, Reporting and Artifacts
 
 - **BEFORE → AFTER Comparison:** Kernel DPC load (`%`), DPC queue/sec, free RAM (`MB`), active services count, and kernel timer resolution (`ms`).
@@ -352,6 +360,7 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### 🔄 Full and Selective Rollback
 
 1. **1-Click GUI Uninstall:** Re-run the script and click the **`🗑`** trash icon in the top-right corner. It triggers `Eastrica_Complete_Rollback.cmd`, stops tasks/timer holder, removes context menus, `Eastrica` registry keys, and Ninja `PATH`, and cleanly deletes `C:\EastricaTools`.
@@ -362,6 +371,7 @@ Idles at `0% CPU` using hardware **`WinEventHook`** foreground events:
 <p align="center">
   <img alt="divider-subtle" src="https://github.com/user-attachments/assets/681d8f2d-e039-49f0-86ee-6d4039b77c4d" height="65" alt="" />
 </p>
+
 ### ❓ Frequently Asked Questions (FAQ)
 
 <details>
@@ -434,6 +444,7 @@ On `7900X3D`, `7950X3D`, `9900X3D`, and `9950X3D` CPUs, AMD's `amd3dvcacheSvc` d
 <p align="center">
   <img alt="divider" src="https://github.com/user-attachments/assets/78bbbfb1-2352-4fb7-b479-f366088590d1" height="65" alt="" />
 </p>
+
 ### 🎯 Ключевые возможности и польза
 
 Стандартная конфигурация Windows 10 и особенно Windows 11 (включая ветки **24H2 / 25H2 / 26H2**) оптимизирована под универсальную совместимость и фоновые облачные сервисы Microsoft, а не под стабильный фреймтайм (`0.1% / 1% Low FPS`), низкий инпут-лаг или локальные нейросети. Из-за этого даже мощные системы сталкиваются с:
